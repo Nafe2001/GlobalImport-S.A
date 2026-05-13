@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro | GlobalImport S.A.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="registro.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span>GlobalImport</span>
+        <small>S.A.</small>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="index.html#servicios">Servicios</a>
+        <a href="index.html#contacto">Contacto</a>
+        <a href="registro.html">Registro</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="registro-page">
+    <section class="registro-header">
+      <div class="container">
+        <p class="eyebrow">Registro de usuario</p>
+        <h1>Únete a GlobalImport S.A.</h1>
+        <p>Completa tus datos para acceder a ofertas exclusivas en importación y distribución de productos.</p>
+      </div>
+    </section>
+
+    <section class="registro-form-section">
+      <div class="container form-card">
+        <form class="registro-form" novalidate>
+          <div class="form-section">
+            <div class="section-title">
+              <h2>Datos Personales</h2>
+              <p>Información básica necesaria para la apertura de tu cuenta.</p>
+            </div>
+            <div class="field-grid">
+              <div class="field-group">
+                <label for="full-name">Nombre completo <span aria-hidden="true">*</span></label>
+                <input type="text" id="full-name" name="full-name" required placeholder="Juan Pérez" />
+              </div>
+              <div class="field-group">
+                <label for="birth-date">Fecha de nacimiento <span aria-hidden="true">*</span></label>
+                <input type="date" id="birth-date" name="birth-date" required />
+              </div>
+              <div class="field-group">
+                <label for="document">RUT / Documento <span aria-hidden="true">*</span></label>
+                <input type="text" id="document" name="document" required placeholder="12345678-9" />
+              </div>
+              <div class="field-group">
+                <label for="gender">Género</label>
+                <select id="gender" name="gender">
+                  <option value="">Selecciona una opción</option>
+                  <option>Masculino</option>
+                  <option>Femenino</option>
+                  <option>No binario</option>
+                  <option>Prefiero no decir</option>
+                </select>
+              </div>
+              <div class="field-group field-full">
+                <label for="nationality">Nacionalidad</label>
+                <select id="nationality" name="nationality">
+                  <option value="">Selecciona tu país</option>
+                  <option>Argentina</option>
+                  <option>Brasil</option>
+                  <option>Chile</option>
+                  <option>Uruguay</option>
+                  <option>Perú</option>
+                  <option>Colombia</option>
+                  <option>España</option>
+                  <option>Estados Unidos</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section alternate">
+            <div class="section-title">
+              <h2>Datos de Contacto y Acceso</h2>
+              <p>Correo, contraseña y teléfono para tu perfil de cliente.</p>
+            </div>
+            <div class="field-grid">
+              <div class="field-group">
+                <label for="email">Correo electrónico <span aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" required placeholder="correo@ejemplo.com" />
+              </div>
+              <div class="field-group">
+                <label for="confirm-email">Confirmar correo <span aria-hidden="true">*</span></label>
+                <input type="email" id="confirm-email" name="confirm-email" required placeholder="correo@ejemplo.com" />
+              </div>
+              <div class="field-group">
+                <label for="password">Contraseña <span aria-hidden="true">*</span></label>
+                <input type="password" id="password" name="password" required placeholder="Mínimo 8 caracteres" />
+                <div class="password-strength">
+                  <span class="strength-bar"></span>
+                  <span class="strength-bar"></span>
+                  <span class="strength-bar"></span>
+                </div>
+              </div>
+              <div class="field-group">
+                <label for="confirm-password">Confirmar contraseña <span aria-hidden="true">*</span></label>
+                <input type="password" id="confirm-password" name="confirm-password" required placeholder="Repite tu contraseña" />
+              </div>
+              <div class="field-group field-full">
+                <label for="phone">Teléfono <span aria-hidden="true">*</span></label>
+                <input type="tel" id="phone" name="phone" required placeholder="+54 9 11 1234 5678" />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <div class="section-title">
+              <h2>Dirección de Entrega</h2>
+              <p>Indica el lugar donde prefieres recibir tus pedidos.</p>
+            </div>
+            <div class="field-grid">
+              <div class="field-group">
+                <label for="country">País <span aria-hidden="true">*</span></label>
+                <select id="country" name="country" required>
+                  <option value="">Selecciona</option>
+                  <option>Argentina</option>
+                  <option>Chile</option>
+                  <option>Uruguay</option>
+                  <option>Brasil</option>
+                  <option>Perú</option>
+                  <option>Colombia</option>
+                  <option>Paraguay</option>
+                  <option>Estados Unidos</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="state">Provincia / Estado <span aria-hidden="true">*</span></label>
+                <input type="text" id="state" name="state" required placeholder="Buenos Aires" />
+              </div>
+              <div class="field-group">
+                <label for="city">Ciudad <span aria-hidden="true">*</span></label>
+                <input type="text" id="city" name="city" required placeholder="Buenos Aires" />
+              </div>
+              <div class="field-group">
+                <label for="address">Calle y número <span aria-hidden="true">*</span></label>
+                <input type="text" id="address" name="address" required placeholder="Av. Siempre Viva 742" />
+              </div>
+              <div class="field-group">
+                <label for="postal-code">Código postal <span aria-hidden="true">*</span></label>
+                <input type="text" id="postal-code" name="postal-code" required placeholder="C1001ABC" />
+              </div>
+              <div class="field-group">
+                <label for="floor">Piso y departamento</label>
+                <input type="text" id="floor" name="floor" placeholder="Ej. 5A" />
+              </div>
+              <div class="field-group field-full">
+                <label for="reference">Referencia o instrucciones</label>
+                <textarea id="reference" name="reference" maxlength="200" placeholder="Detalle puntos de referencia o acceso"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section alternate">
+            <div class="section-title">
+              <h2>Preferencias y Términos</h2>
+              <p>Cuéntanos tus intereses y acepta las políticas para continuar.</p>
+            </div>
+            <div class="field-grid">
+              <div class="field-group field-full">
+                <p class="field-label">Categorías de interés</p>
+                <div class="checkbox-grid">
+                  <label><input type="checkbox" name="interest" value="Electronica" /> Electrónica</label>
+                  <label><input type="checkbox" name="interest" value="Indumentaria" /> Indumentaria</label>
+                  <label><input type="checkbox" name="interest" value="Hogar" /> Hogar</label>
+                  <label><input type="checkbox" name="interest" value="Otros" /> Otros</label>
+                </div>
+              </div>
+              <div class="field-group field-full">
+                <p class="field-label">Tipo de cliente</p>
+                <div class="radio-grid">
+                  <label><input type="radio" name="client-type" value="Consumidor final" checked /> Consumidor final</label>
+                  <label><input type="radio" name="client-type" value="Revendedor" /> Revendedor</label>
+                  <label><input type="radio" name="client-type" value="Empresa" /> Empresa</label>
+                </div>
+              </div>
+              <div class="field-group">
+                <label for="how-hear">¿Cómo nos conociste?</label>
+                <select id="how-hear" name="how-hear">
+                  <option value="">Selecciona</option>
+                  <option>Redes sociales</option>
+                  <option>Recomendación</option>
+                  <option>Búsqueda web</option>
+                  <option>Publicidad</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label class="checkbox-label"><input type="checkbox" id="newsletter" name="newsletter" /> Suscribirme al newsletter</label>
+              </div>
+              <div class="field-group field-full">
+                <label class="checkbox-label"><input type="checkbox" id="terms" name="terms" required /> Acepto los <a href="#">Términos y Condiciones</a> <span aria-hidden="true">*</span></label>
+              </div>
+              <div class="field-group field-full">
+                <label class="checkbox-label"><input type="checkbox" id="privacy" name="privacy" required /> Acepto la <a href="#">Política de Privacidad</a> <span aria-hidden="true">*</span></label>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="reset" class="btn btn-secondary">Limpiar formulario</button>
+            <button type="submit" class="btn btn-primary">Registrarme</button>
+          </div>
+
+          <p class="login-link">Ya tengo cuenta, <a href="#">iniciar sesión</a>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

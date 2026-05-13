@@ -1,0 +1,201 @@
+:root {
+  --bg: #f4f8fc;
+  --surface: #ffffff;
+  --primary: #1b6ca8;
+  --accent: #ff8b3d;
+  --text: #17212b;
+  --muted: #5b6c7c;
+  --border: #d7e2eb;
+  --shadow: 0 24px 60px rgba(23, 33, 43, 0.11);
+}
+
+body {
+  background: var(--bg);
+}
+
+.registro-page {
+  padding: 32px 0 64px;
+}
+
+.registro-header {
+  padding: 56px 0 32px;
+}
+
+.registro-header h1 {
+  margin: 0 0 16px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2.8rem, 4vw, 3.6rem);
+}
+
+.registro-header p {
+  max-width: 760px;
+  color: var(--muted);
+}
+
+.form-card {
+  background: var(--surface);
+  border-radius: 30px;
+  padding: 36px;
+  box-shadow: var(--shadow);
+}
+
+.registro-form {
+  display: grid;
+  gap: 28px;
+}
+
+.form-section {
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: #f9fbff;
+}
+
+.form-section.alternate {
+  background: #ffffff;
+}
+
+.section-title h2 {
+  margin: 0 0 10px;
+  font-size: 1.5rem;
+}
+
+.section-title p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.field-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.field-group {
+  display: grid;
+  gap: 10px;
+}
+
+.field-full {
+  grid-column: 1 / -1;
+}
+
+label,
+.field-label {
+  font-weight: 600;
+  color: var(--text);
+}
+
+label span,
+.checkbox-label span {
+  color: var(--accent);
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #ffffff;
+  color: var(--text);
+  font: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(27, 108, 168, 0.12);
+}
+
+input.error,
+select.error,
+textarea.error {
+  border-color: #d93025;
+}
+
+.password-strength {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.strength-bar {
+  flex: 1;
+  height: 8px;
+  border-radius: 999px;
+  background: #e4ecf6;
+}
+
+.strength-bar:nth-child(1) {
+  width: 100%;
+  background: #ffb56b;
+}
+
+.strength-bar:nth-child(2) {
+  background: #ffcc8d;
+}
+
+.strength-bar:nth-child(3) {
+  background: #c6e4ff;
+}
+
+.checkbox-grid,
+.radio-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.checkbox-label,
+.radio-grid label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+}
+
+.form-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-actions .btn {
+  min-width: 180px;
+}
+
+.login-link {
+  margin: 0;
+  text-align: center;
+  color: var(--muted);
+}
+
+.login-link a {
+  color: var(--primary);
+}
+
+@media (max-width: 900px) {
+  .field-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .registro-page {
+    padding: 24px 0 48px;
+  }
+
+  .form-card {
+    padding: 24px;
+  }
+
+  .form-section {
+    padding: 22px;
+  }
+}
